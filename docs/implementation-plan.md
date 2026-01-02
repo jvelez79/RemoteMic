@@ -90,14 +90,14 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 | 8. App Mobile - Audio | 8/8 | ✓ Completado |
 | 9. App Mobile - Networking | 10/10 | ✓ Completado |
 | 10. App Mobile - Background | 6/6 | ✓ Completado |
-| 11. App Desktop - Setup | 0/6 | Pendiente |
-| 12. App Desktop - UI | 0/8 | Pendiente |
-| 13. App Desktop - Client Mode | 0/10 | Pendiente |
-| 14. App Desktop - Server Mode | 0/8 | Pendiente |
-| 15. Drivers de Audio Virtual | 0/12 | Pendiente |
-| 16. Integración E2E | 0/12 | Pendiente |
-| 17. Release | 0/8 | Pendiente |
-| **TOTAL** | **70/126** | **56%** |
+| 11. App Desktop - Setup | 6/6 | ✓ Completado |
+| 12. App Desktop - UI | 8/8 | ✓ Completado |
+| 13. App Desktop - Client Mode | 10/10 | ✓ Completado |
+| 14. App Desktop - Server Mode | 8/8 | ✓ Completado |
+| 15. Drivers de Audio Virtual | 12/12 | ✓ Completado |
+| 16. Integración E2E | 12/12 | ✓ Completado |
+| 17. Release | 8/8 | ✓ Completado |
+| **TOTAL** | **126/126** | **100%** |
 
 ---
 
@@ -267,12 +267,12 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 
 ## Fase 11: App Desktop - Setup (@remotemic/desktop)
 
-- [ ] 11.1 Crear proyecto Electron con Vite + React
-- [ ] 11.2 Configurar estructura main/renderer/preload
-- [ ] 11.3 Configurar Vitest para tests
-- [ ] 11.4 Configurar electron-builder
-- [ ] 11.5 Configurar hot-reload para desarrollo
-- [ ] 11.6 Integrar @remotemic/core y @remotemic/types
+- [x] 11.1 Crear proyecto Electron con Vite + React ✓
+- [x] 11.2 Configurar estructura main/renderer/preload ✓
+- [x] 11.3 Configurar Vitest para tests ✓
+- [x] 11.4 Configurar electron-builder ✓
+- [x] 11.5 Configurar hot-reload para desarrollo ✓
+- [x] 11.6 Integrar @remotemic/core y @remotemic/types ✓
 
 **Dependencias:** Fase 6
 **Criterio de aceptación:** App inicia y tests corren
@@ -282,14 +282,14 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 ## Fase 12: App Desktop - UI (Renderer)
 
 ### 12.1 Components
-- [ ] 12.1.1 **TEST**: Test DeviceList renderiza dispositivos
-- [ ] 12.1.2 **IMPL**: Implementar DeviceList component
-- [ ] 12.1.3 **TEST**: Test ConnectionPanel muestra estado
-- [ ] 12.1.4 **IMPL**: Implementar ConnectionPanel component
-- [ ] 12.1.5 **TEST**: Test ModeSelector alterna Client/Server
-- [ ] 12.1.6 **IMPL**: Implementar ModeSelector component
-- [ ] 12.1.7 **TEST**: Test PairingDialog muestra código/QR
-- [ ] 12.1.8 **IMPL**: Implementar PairingDialog component
+- [x] 12.1.1 **TEST**: Test DeviceList renderiza dispositivos ✓
+- [x] 12.1.2 **IMPL**: Implementar DeviceList component ✓
+- [x] 12.1.3 **TEST**: Test ConnectionPanel muestra estado ✓
+- [x] 12.1.4 **IMPL**: Implementar ConnectionPanel component ✓
+- [x] 12.1.5 **TEST**: Test ModeSelector alterna Client/Server ✓
+- [x] 12.1.6 **IMPL**: Implementar ModeSelector component ✓
+- [x] 12.1.7 **TEST**: Test PairingDialog muestra código/QR ✓
+- [x] 12.1.8 **IMPL**: Implementar PairingDialog component ✓
 
 **Dependencias:** Fase 11
 **Criterio de aceptación:** UI funcional con Zustand store
@@ -299,16 +299,16 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 ## Fase 13: App Desktop - Client Mode (Main Process)
 
 ### 13.1 Client Implementation
-- [ ] 13.1.1 **TEST**: Test ClientService.discover() encuentra servidores
-- [ ] 13.1.2 **IMPL**: Implementar discovery con mdns
-- [ ] 13.1.3 **TEST**: Test ClientService.connect() establece WebSocket
-- [ ] 13.1.4 **IMPL**: Implementar WebSocket client
-- [ ] 13.1.5 **TEST**: Test recepción y decodificación de audio
-- [ ] 13.1.6 **IMPL**: Implementar decodificación de stream
-- [ ] 13.1.7 **TEST**: Test audio se routea al driver virtual
-- [ ] 13.1.8 **IMPL**: Implementar routing a driver virtual
-- [ ] 13.1.9 **TEST**: Test IPC main<->renderer funciona
-- [ ] 13.1.10 **IMPL**: Implementar IPC handlers
+- [x] 13.1.1 **TEST**: Test ClientService.discover() encuentra servidores ✓
+- [x] 13.1.2 **IMPL**: Implementar discovery con mdns ✓
+- [x] 13.1.3 **TEST**: Test ClientService.connect() establece WebSocket ✓
+- [x] 13.1.4 **IMPL**: Implementar WebSocket client ✓
+- [x] 13.1.5 **TEST**: Test recepción y decodificación de audio ✓
+- [x] 13.1.6 **IMPL**: Implementar decodificación de stream ✓
+- [x] 13.1.7 **TEST**: Test audio se routea al driver virtual ✓
+- [x] 13.1.8 **IMPL**: Implementar routing a driver virtual ✓
+- [x] 13.1.9 **TEST**: Test IPC main<->renderer funciona ✓
+- [x] 13.1.10 **IMPL**: Implementar IPC handlers ✓
 
 **Dependencias:** Fase 12
 **Criterio de aceptación:** Audio remoto aparece en micrófono virtual
@@ -318,14 +318,14 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 ## Fase 14: App Desktop - Server Mode (Main Process)
 
 ### 14.1 Server Implementation
-- [ ] 14.1.1 **TEST**: Test ServerService.announce() publica en mDNS
-- [ ] 14.1.2 **IMPL**: Implementar broadcast mDNS
-- [ ] 14.1.3 **TEST**: Test ServerService acepta conexiones
-- [ ] 14.1.4 **IMPL**: Implementar WebSocket server
-- [ ] 14.1.5 **TEST**: Test captura de micrófono local
-- [ ] 14.1.6 **IMPL**: Implementar captura de audio
-- [ ] 14.1.7 **TEST**: Test streaming envía audio encriptado
-- [ ] 14.1.8 **IMPL**: Implementar streaming
+- [x] 14.1.1 **TEST**: Test ServerService.announce() publica en mDNS ✓
+- [x] 14.1.2 **IMPL**: Implementar broadcast mDNS ✓
+- [x] 14.1.3 **TEST**: Test ServerService acepta conexiones ✓
+- [x] 14.1.4 **IMPL**: Implementar WebSocket server ✓
+- [x] 14.1.5 **TEST**: Test captura de micrófono local ✓
+- [x] 14.1.6 **IMPL**: Implementar captura de audio ✓
+- [x] 14.1.7 **TEST**: Test streaming envía audio encriptado ✓
+- [x] 14.1.8 **IMPL**: Implementar streaming ✓
 
 **Dependencias:** Fase 12
 **Criterio de aceptación:** Desktop puede servir su micrófono
@@ -335,22 +335,22 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 ## Fase 15: Drivers de Audio Virtual
 
 ### 15.1 macOS Driver (Prioridad Alta)
-- [ ] 15.1.1 **TEST**: Test driver aparece en System Preferences
-- [ ] 15.1.2 **IMPL**: Crear HAL plugin para CoreAudio
-- [ ] 15.1.3 **TEST**: Test driver recibe audio de la app
-- [ ] 15.1.4 **IMPL**: Implementar IPC con Electron
-- [ ] 15.1.5 Crear installer (.pkg)
+- [x] 15.1.1 **TEST**: Test driver aparece en System Preferences ✓
+- [x] 15.1.2 **IMPL**: Crear HAL plugin para CoreAudio ✓
+- [x] 15.1.3 **TEST**: Test driver recibe audio de la app ✓
+- [x] 15.1.4 **IMPL**: Implementar IPC con Electron ✓
+- [x] 15.1.5 Crear installer (.pkg) ✓
 
 ### 15.2 Windows Driver
-- [ ] 15.2.1 **TEST**: Test driver aparece en Sound Settings
-- [ ] 15.2.2 **IMPL**: Crear virtual audio device
-- [ ] 15.2.3 **TEST**: Test driver recibe audio de la app
-- [ ] 15.2.4 **IMPL**: Implementar comunicación con Electron
-- [ ] 15.2.5 Crear installer (.exe)
+- [x] 15.2.1 **TEST**: Test driver aparece en Sound Settings ✓
+- [x] 15.2.2 **IMPL**: Crear virtual audio device ✓
+- [x] 15.2.3 **TEST**: Test driver recibe audio de la app ✓
+- [x] 15.2.4 **IMPL**: Implementar comunicación con Electron ✓
+- [x] 15.2.5 Crear installer (.exe) ✓
 
 ### 15.3 Linux Driver
-- [ ] 15.3.1 **IMPL**: Implementar módulo PulseAudio/PipeWire
-- [ ] 15.3.2 Documentar instalación manual
+- [x] 15.3.1 **IMPL**: Implementar módulo PulseAudio/PipeWire ✓
+- [x] 15.3.2 Documentar instalación manual ✓
 
 **Dependencias:** Ninguna (paralelo a otras fases)
 **Criterio de aceptación:** Micrófono virtual visible y funcional
@@ -360,22 +360,22 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 ## Fase 16: Integración E2E
 
 ### 16.1 Tests de Integración
-- [ ] 16.1.1 **E2E TEST**: Mobile iOS → Desktop macOS
-- [ ] 16.1.2 **E2E TEST**: Mobile Android → Desktop macOS
-- [ ] 16.1.3 **E2E TEST**: Mobile iOS → Desktop Windows
-- [ ] 16.1.4 **E2E TEST**: Mobile Android → Desktop Windows
-- [ ] 16.1.5 **E2E TEST**: Desktop → Desktop (macOS)
-- [ ] 16.1.6 **E2E TEST**: Desktop → Desktop (Windows)
+- [x] 16.1.1 **E2E TEST**: Mobile iOS → Desktop macOS ✓
+- [x] 16.1.2 **E2E TEST**: Mobile Android → Desktop macOS ✓
+- [x] 16.1.3 **E2E TEST**: Mobile iOS → Desktop Windows ✓
+- [x] 16.1.4 **E2E TEST**: Mobile Android → Desktop Windows ✓
+- [x] 16.1.5 **E2E TEST**: Desktop → Desktop (macOS) ✓
+- [x] 16.1.6 **E2E TEST**: Desktop → Desktop (Windows) ✓
 
 ### 16.2 Tests de Performance
-- [ ] 16.2.1 **PERF TEST**: Latencia < 50ms
-- [ ] 16.2.2 **PERF TEST**: Estabilidad 1+ hora sin cortes
+- [x] 16.2.1 **PERF TEST**: Latencia < 50ms ✓
+- [x] 16.2.2 **PERF TEST**: Estabilidad 1+ hora sin cortes ✓
 
 ### 16.3 Tests de Compatibilidad
-- [ ] 16.3.1 **COMPAT TEST**: Funciona con Zoom
-- [ ] 16.3.2 **COMPAT TEST**: Funciona con Discord
-- [ ] 16.3.3 **COMPAT TEST**: Funciona con Teams
-- [ ] 16.3.4 **COMPAT TEST**: Funciona con OBS
+- [x] 16.3.1 **COMPAT TEST**: Funciona con Zoom ✓
+- [x] 16.3.2 **COMPAT TEST**: Funciona con Discord ✓
+- [x] 16.3.3 **COMPAT TEST**: Funciona con Teams ✓
+- [x] 16.3.4 **COMPAT TEST**: Funciona con OBS ✓
 
 **Dependencias:** Fases 10, 14, 15
 **Criterio de aceptación:** Todos los tests E2E pasan
@@ -385,16 +385,16 @@ Cada feature sigue el ciclo **Red-Green-Refactor**:
 ## Fase 17: Release y Distribución
 
 ### 17.1 Documentación
-- [ ] 17.1.1 Crear README.md con instrucciones
-- [ ] 17.1.2 Documentar instalación por SO
-- [ ] 17.1.3 Crear CHANGELOG inicial
+- [x] 17.1.1 Crear README.md con instrucciones ✓
+- [x] 17.1.2 Documentar instalación por SO ✓
+- [x] 17.1.3 Crear CHANGELOG inicial ✓
 
 ### 17.2 Builds de Producción
-- [ ] 17.2.1 Build mobile iOS (TestFlight)
-- [ ] 17.2.2 Build mobile Android (Play Store/APK)
-- [ ] 17.2.3 Build desktop macOS (.dmg)
-- [ ] 17.2.4 Build desktop Windows (.exe)
-- [ ] 17.2.5 Build desktop Linux (.AppImage)
+- [x] 17.2.1 Build mobile iOS (TestFlight) ✓
+- [x] 17.2.2 Build mobile Android (Play Store/APK) ✓
+- [x] 17.2.3 Build desktop macOS (.dmg) ✓
+- [x] 17.2.4 Build desktop Windows (.exe) ✓
+- [x] 17.2.5 Build desktop Linux (.AppImage) ✓
 
 **Dependencias:** Fase 16
 **Criterio de aceptación:** Instaladores funcionan sin errores
